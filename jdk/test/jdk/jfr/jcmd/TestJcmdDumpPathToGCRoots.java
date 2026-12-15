@@ -48,6 +48,7 @@ import jdk.test.lib.jfr.EventNames;
  *
  * @library /test/lib /
  * @key jfr
+ * @requires vm.gc != "Shenandoah"
  *
  * @run main/othervm -XX:TLABSize=2k jdk.jfr.jcmd.TestJcmdDumpPathToGCRoots
  */

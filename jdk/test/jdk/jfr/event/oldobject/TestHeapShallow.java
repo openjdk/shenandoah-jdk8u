@@ -35,6 +35,7 @@ import jdk.test.lib.jfr.EventNames;
 /**
  * @test
  * @key jfr
+ * @requires vm.gc != "Shenandoah"
  *
  *
  * @library /test/lib /

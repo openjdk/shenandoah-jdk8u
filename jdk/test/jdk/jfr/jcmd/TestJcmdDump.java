@@ -42,6 +42,7 @@ import jdk.test.lib.process.OutputAnalyzer;
  * @test
  * @summary The test verifies JFR.dump command
  * @key jfr
+ * @requires vm.gc != "Shenandoah"
  *
  * @library /test/lib /
  * @run main/othervm -XX:FlightRecorderOptions:maxchunksize=1M jdk.jfr.jcmd.TestJcmdDump

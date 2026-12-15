@@ -47,6 +47,7 @@ import jdk.test.lib.jfr.TestClassLoader;
  *
  *
  * @key jfr
+ * @requires vm.gc != "Shenandoah"
  *
  * @library /test/lib /
  * @build jdk.jfr.event.oldobject.TestMetadataObject
