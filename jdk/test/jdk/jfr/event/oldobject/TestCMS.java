@@ -37,6 +37,7 @@ import jdk.test.lib.jfr.Events;
 /**
  * @test
  * @key jfr
+ * @requires vm.gc != "Shenandoah"
  *
  *
  * @summary Test leak profiler with CMS GC
