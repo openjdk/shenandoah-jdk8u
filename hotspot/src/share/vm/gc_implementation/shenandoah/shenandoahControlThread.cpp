@@ -552,6 +552,10 @@ void ShenandoahControlThread::request_gc(GCCause::Cause cause) {
          GCCause::is_serviceability_requested_gc(cause) ||
          cause == GCCause::_shenandoah_metadata_gc_clear_softrefs ||
          cause == GCCause::_full_gc_alot ||
+         // JDK11: cause == GCCause::_wb_full_gc ||
+         // JDK8 specific: since we have no _wb_full_gc, and WB_FullGC actually does
+         // a _last_ditch_collection (see whitebox:889), lets use that one instead.
+         cause == GCCause::_last_ditch_collection ||
          cause == GCCause::_scavenge_alot,
          "only requested GCs here");
 
